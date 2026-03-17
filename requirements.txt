@@ -1,0 +1,6 @@
+transformers
+Pillow
+open3d
+av
+numpy
+torch
